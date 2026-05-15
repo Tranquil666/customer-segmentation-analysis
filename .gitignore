@@ -1,0 +1,33 @@
+# Dataset (large binary, download via data_loader.py)
+data/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Environments
+.env
+.venv
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs (regenerated on each run)
+outputs/pipeline.log
+
+# Models and figures are committed so Vercel & reviewers can see outputs
+# (remove these lines if the repo gets too large)
+.Rhistory

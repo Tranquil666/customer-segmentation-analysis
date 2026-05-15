@@ -1,0 +1,32 @@
+data:
+  url: "https://archive.ics.uci.edu/ml/machine-learning-databases/00352/Online%20Retail.xlsx"
+  local_path: "data/online_retail.xlsx"
+
+preprocessing:
+  min_quantity: 1
+  min_unit_price: 0.01
+
+churn:
+  days: 90
+  threshold: auto        # "auto" = Youden's J; or a float like 0.45
+
+clustering:
+  method: kmeans         # "kmeans" or "gmm"
+  k: null                # null = auto-detect via silhouette
+  max_k: 8
+  log_transform: true    # log1p Frequency + Monetary before scaling
+
+clv:
+  time_horizon_months: 12
+  margin: 0.10           # gross margin assumed for CLV calculation
+  penalizer_coef: 0.01
+
+survival:
+  min_purchases: 2       # customers with < 2 orders excluded from survival analysis
+
+rfm:
+  score_bins: 5
+
+logging:
+  level: INFO            # DEBUG | INFO | WARNING
+  file: "outputs/pipeline.log"
